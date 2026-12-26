@@ -1168,11 +1168,7 @@ fn contents(app: &mut App, ui: &mut egui::Ui, covers_only: bool, grid_art: Optio
             theme::paint_icon(ui, Icon::Library, rect, 22.0, color);
         }
         response.widget_info(|| {
-            egui::WidgetInfo::labeled(
-                egui::Role::Button,
-                ui.is_enabled(),
-                library_label.as_ref(),
-            )
+            egui::WidgetInfo::labeled(egui::Role::Button, ui.is_enabled(), library_label.as_ref())
         });
         theme::focus_ring(ui, &response);
         if response
@@ -1324,12 +1320,7 @@ fn contents(app: &mut App, ui: &mut egui::Ui, covers_only: bool, grid_art: Optio
                 let by_you = app.settings.library_by_you;
                 let response = theme::soft_button(ui, &palette, None, &label, by_you);
                 response.widget_info(|| {
-                    egui::WidgetInfo::selected(
-                        egui::Role::Button,
-                        ui.is_enabled(),
-                        by_you,
-                        &*label,
-                    )
+                    egui::WidgetInfo::selected(egui::Role::Button, ui.is_enabled(), by_you, &*label)
                 });
                 if response.clicked() {
                     app.actions.push(Action::SetLibraryByYou(!by_you));
@@ -3427,8 +3418,9 @@ mod ordering_tests {
                 },
                 |ui| {
                     show(app, ui);
-                    panel_width = egui::PanelState::load(ui.ctx(), crate::ui::root_panel_id("sidebar"))
-                        .map_or(0.0, |state| state.size().x);
+                    panel_width =
+                        egui::PanelState::load(ui.ctx(), crate::ui::root_panel_id("sidebar"))
+                            .map_or(0.0, |state| state.size().x);
                     resize_x = ui
                         .read_response(crate::ui::root_panel_id("sidebar").with("__resize"))
                         .map_or(0.0, |r| r.rect.center().x);

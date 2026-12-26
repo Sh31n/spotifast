@@ -87,9 +87,7 @@ pub fn handle(app: &mut App, ctx: &egui::Context) {
         key(
             Modifiers::COMMAND | Modifiers::SHIFT,
             Key::L,
-            Action::SetSidebarCoversOnly(
-                !app.settings.sidebar_visible || !app.sidebar_covers_only,
-            ),
+            Action::SetSidebarCoversOnly(!app.settings.sidebar_visible || !app.sidebar_covers_only),
         );
         key(Modifiers::COMMAND, Key::F, Action::FocusSearch);
         key(Modifiers::COMMAND, Key::B, Action::ToggleSidebar);
