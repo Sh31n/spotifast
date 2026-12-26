@@ -4381,3 +4381,18 @@ msgstr ""
 "atau mesin virtual ini tidak menyediakannya. Pasang driver grafis, atau "
 "aktifkan akselerasi GPU untuk mesin virtual. Buka {url} untuk membaca lebih "
 "lanjut?"
+
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Perluas bilah sisi (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Perluas bilah sisi (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Tampilkan sampul saja (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Tampilkan sampul saja (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Tampilkan sampul saja di bilah sisi"

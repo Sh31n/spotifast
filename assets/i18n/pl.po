@@ -4462,6 +4462,21 @@ msgstr ""
 "graficzny albo włącz akcelerację GPU maszyny wirtualnej. Otworzyć {url}, aby "
 "dowiedzieć się więcej?"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Rozwiń pasek boczny (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Rozwiń pasek boczny (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Pokaż tylko okładki (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Pokaż tylko okładki (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Pokaż tylko okładki na pasku bocznym"
+
 #~ msgid "Go to anything"
 #~ msgstr "Przejdź do dowolnego miejsca"
 

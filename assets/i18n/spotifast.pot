@@ -4221,3 +4221,18 @@ msgid ""
 "virtual machine does not provide one. Install the graphics driver, or turn "
 "on GPU acceleration for the virtual machine. Open {url} to read more?"
 msgstr ""
+
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr ""
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr ""
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr ""
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr ""
+
+msgid "Show only covers in the sidebar"
+msgstr ""

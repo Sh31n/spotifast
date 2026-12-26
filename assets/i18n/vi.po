@@ -4377,3 +4377,18 @@ msgstr ""
 "Spotifast cần trình điều khiển đồ họa hỗ trợ OpenGL 2.0 trở lên, nhưng máy "
 "tính hoặc máy ảo này không có. Hãy cài đặt trình điều khiển đồ họa hoặc bật "
 "tăng tốc GPU cho máy ảo. Mở {url} để đọc thêm?"
+
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Mở rộng thanh bên (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Mở rộng thanh bên (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Chỉ hiện ảnh bìa (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Chỉ hiện ảnh bìa (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Chỉ hiện ảnh bìa trong thanh bên"

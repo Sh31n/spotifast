@@ -4359,6 +4359,21 @@ msgstr ""
 "나 가상 머신의 GPU 가속을 켜세요. 자세한 내용을 보려면 {url}을(를) 여시겠습니"
 "까?"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "사이드바 펼치기 (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "사이드바 펼치기 (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "커버만 표시 (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "커버만 표시 (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "사이드바에 커버만 표시"
+
 #~ msgid "Go to anything"
 #~ msgstr "어디로든 이동"
 

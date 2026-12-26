@@ -4413,6 +4413,21 @@ msgstr ""
 "するか、仮想マシンの GPU アクセラレーションを有効にしてください。詳しくは "
 "{url} を開きますか？"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "サイドバーを展開 (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "サイドバーを展開 (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "カバーのみ表示 (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "カバーのみ表示 (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "サイドバーにカバーのみ表示"
+
 #~ msgid "Go to anything"
 #~ msgstr "どこへでも移動"
 

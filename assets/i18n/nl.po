@@ -4442,6 +4442,21 @@ msgstr ""
 "stuurprogramma of zet GPU-versnelling aan voor de virtuele machine. {url} "
 "openen voor meer informatie?"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Zijbalk uitvouwen (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Zijbalk uitvouwen (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Alleen hoezen tonen (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Alleen hoezen tonen (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Alleen hoezen tonen in de zijbalk"
+
 #~ msgid "Go to anything"
 #~ msgstr "Ga naar alles"
 

@@ -4274,6 +4274,21 @@ msgstr ""
 "器沒有提供。請安裝顯示卡驅動程式，或為虛擬機器開啟 GPU 加速。要開啟 {url} 了"
 "解更多嗎？"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "展開側邊欄 (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "展開側邊欄 (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "僅顯示封面 (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "僅顯示封面 (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "在側邊欄中僅顯示封面"
+
 #~ msgid "Go to anything"
 #~ msgstr "前往任意位置"
 

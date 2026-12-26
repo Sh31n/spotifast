@@ -4446,6 +4446,21 @@ msgstr ""
 "PC o máquina virtual no lo ofrece. Instala el controlador gráfico o activa "
 "la aceleración por GPU de la máquina virtual. ¿Abrir {url} para saber más?"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Expandir barra lateral (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Expandir barra lateral (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Mostrar solo las carátulas (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Mostrar solo las carátulas (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Mostrar solo las carátulas en la barra lateral"
+
 #~ msgid "Go to anything"
 #~ msgstr "Ir a cualquier parte"
 

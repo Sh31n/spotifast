@@ -4403,6 +4403,21 @@ msgstr ""
 "eller slå på GPU-acceleration för den virtuella maskinen. Öppna {url} för "
 "att läsa mer?"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Expandera sidofältet (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Expandera sidofältet (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Visa endast omslag (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Visa endast omslag (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Visa endast omslag i sidofältet"
+
 #~ msgid "Go to anything"
 #~ msgstr "Gå till vad som helst"
 

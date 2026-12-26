@@ -4460,6 +4460,21 @@ msgstr ""
 "драйвер или включите GPU-ускорение для виртуальной машины. Открыть {url}, "
 "чтобы узнать больше?"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Развернуть боковую панель (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Развернуть боковую панель (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Показывать только обложки (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Показывать только обложки (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Показывать только обложки на боковой панели"
+
 #~ msgid "Go to anything"
 #~ msgstr "Перейти куда угодно"
 

@@ -4467,6 +4467,21 @@ msgstr ""
 "Grafiktreiber oder schalte die GPU-Beschleunigung der virtuellen Maschine "
 "ein. {url} öffnen, um mehr zu erfahren?"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Seitenleiste erweitern (Strg+Umschalt+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Seitenleiste erweitern (Cmd+Umschalt+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Nur Cover anzeigen (Strg+Umschalt+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Nur Cover anzeigen (Cmd+Umschalt+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Nur Cover in der Seitenleiste anzeigen"
+
 #~ msgid "Go to anything"
 #~ msgstr "Zu allem springen"
 

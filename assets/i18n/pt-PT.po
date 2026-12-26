@@ -4446,6 +4446,21 @@ msgstr ""
 "controlador gráfico ou ative a aceleração por GPU da máquina virtual. Abrir "
 "{url} para saber mais?"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Expandir barra lateral (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Expandir barra lateral (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Mostrar apenas as capas (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Mostrar apenas as capas (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Mostrar apenas as capas na barra lateral"
+
 #~ msgid "Go to anything"
 #~ msgstr "Ir para qualquer lugar"
 

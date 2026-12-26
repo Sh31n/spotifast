@@ -4268,6 +4268,21 @@ msgstr ""
 "有提供。请安装显卡驱动程序，或为虚拟机开启 GPU 加速。要打开 {url} 了解更多"
 "吗？"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "展开侧边栏 (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "展开侧边栏 (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "仅显示封面 (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "仅显示封面 (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "在侧边栏中仅显示封面"
+
 #~ msgid "Go to anything"
 #~ msgstr "前往任意位置"
 

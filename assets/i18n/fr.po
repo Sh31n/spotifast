@@ -4478,6 +4478,21 @@ msgstr ""
 "graphique ou activez l’accélération GPU de la machine virtuelle. Ouvrir "
 "{url} pour en savoir plus ?"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Agrandir la barre latérale (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Agrandir la barre latérale (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Afficher uniquement les pochettes (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Afficher uniquement les pochettes (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Afficher uniquement les pochettes dans la barre latérale"
+
 #~ msgid "Go to anything"
 #~ msgstr "Accéder à n’importe quoi"
 

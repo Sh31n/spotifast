@@ -4471,6 +4471,21 @@ msgstr ""
 "драйвер або увімкніть GPU-прискорення для віртуальної машини. Відкрити "
 "{url}, щоб дізнатися більше?"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Розгорнути бічну панель (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Розгорнути бічну панель (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Показувати лише обкладинки (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Показувати лише обкладинки (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Показувати лише обкладинки на бічній панелі"
+
 #~ msgid "Go to anything"
 #~ msgstr "Перейти будь-куди"
 
