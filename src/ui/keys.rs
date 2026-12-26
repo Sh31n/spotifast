@@ -13,6 +13,7 @@ pub(super) const fn platform_shortcut<'a>(ctrl: &'a str, cmd: &'a str) -> &'a st
 }
 
 pub(super) const SIDEBAR_SHORTCUT: &str = platform_shortcut("Ctrl+B", "Cmd+B");
+pub(super) const COVERS_ONLY_SHORTCUT: &str = platform_shortcut("Ctrl+Shift+L", "Cmd+Shift+L");
 pub(super) const QUIT_SHORTCUT: &str = platform_shortcut("Ctrl+Q", "Cmd+Q");
 pub(super) const WINAMP_SHORTCUT: &str = platform_shortcut("Ctrl+M", "Cmd+Shift+M");
 pub(super) const MILKDROP_SHORTCUT: &str = platform_shortcut("Ctrl+Shift+K", "Cmd+Shift+K");
@@ -82,6 +83,14 @@ pub fn handle(app: &mut App, ctx: &egui::Context) {
                 Action::ToggleQueuePanel,
             );
         }
+        // From a hidden sidebar the covers come up; otherwise it switches.
+        key(
+            Modifiers::COMMAND | Modifiers::SHIFT,
+            Key::L,
+            Action::SetSidebarCoversOnly(
+                !app.settings.sidebar_visible || !app.sidebar_covers_only,
+            ),
+        );
         key(Modifiers::COMMAND, Key::F, Action::FocusSearch);
         key(Modifiers::COMMAND, Key::B, Action::ToggleSidebar);
         key(Modifiers::COMMAND, Key::Comma, Action::Open(Page::Settings));
@@ -376,6 +385,10 @@ pub fn shortcuts(locale: Locale) -> Vec<(Cow<'static, str>, Cow<'static, str>)> 
         (
             keys(SIDEBAR_SHORTCUT),
             gettext(locale, "Show or hide the sidebar"),
+        ),
+        (
+            keys(COVERS_ONLY_SHORTCUT),
+            gettext(locale, "Show only covers in the sidebar"),
         ),
         (
             keys(PALETTE_SHORTCUT),
@@ -845,6 +858,18 @@ mod tests {
             format!("{:?}", [Action::ToggleSidebar]),
             "the sidebar shortcut still toggles the sidebar"
         );
+        assert_eq!(
+            press(&mut app, Key::L, shift),
+            format!("{:?}", [Action::SetSidebarCoversOnly(true)]),
+            "the covers shortcut collapses the sidebar, not Liked Songs"
+        );
+        app.sidebar_covers_only = true;
+        assert_eq!(
+            press(&mut app, Key::L, shift),
+            format!("{:?}", [Action::SetSidebarCoversOnly(false)]),
+            "the covers shortcut expands the sidebar again"
+        );
+        app.sidebar_covers_only = false;
         assert_eq!(
             press(&mut app, Key::F, command),
             format!("{:?}", [Action::FocusSearch]),

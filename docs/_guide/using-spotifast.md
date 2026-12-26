@@ -374,6 +374,7 @@ Winamp skins do not yet have equivalent accessibility coverage.
 | `N` / `P` | Full screen lyrics: next or previous MilkDrop preset |
 | `Ctrl+F` or `/` | Search |
 | `Ctrl+B` | Show or hide the sidebar |
+| `Ctrl+Shift+L` | Show only covers in the sidebar, or the full sidebar again |
 | `Ctrl+K` | Go to a page, one of your playlists, or a recent search |
 | `Alt+←` / `Alt+→` | Back or forward |
 | `Page Up` / `Page Down` | Scroll the main page one page |

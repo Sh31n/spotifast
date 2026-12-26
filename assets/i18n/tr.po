@@ -4430,6 +4430,21 @@ msgstr ""
 "sürücüsünü yükleyin veya sanal makine için GPU hızlandırmayı açın. Daha "
 "fazlasını okumak için {url} açılsın mı?"
 
+msgid "Expand sidebar (Ctrl+Shift+L)"
+msgstr "Kenar çubuğunu genişlet (Ctrl+Shift+L)"
+
+msgid "Expand sidebar (Cmd+Shift+L)"
+msgstr "Kenar çubuğunu genişlet (Cmd+Shift+L)"
+
+msgid "Show covers only (Ctrl+Shift+L)"
+msgstr "Yalnız kapakları göster (Ctrl+Shift+L)"
+
+msgid "Show covers only (Cmd+Shift+L)"
+msgstr "Yalnız kapakları göster (Cmd+Shift+L)"
+
+msgid "Show only covers in the sidebar"
+msgstr "Kenar çubuğunda yalnız kapakları göster"
+
 #~ msgid "Go to anything"
 #~ msgstr "Herhangi bir yere git"
 
