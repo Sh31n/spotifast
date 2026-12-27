@@ -26,10 +26,8 @@ const BADGE_TEXT_LEFT: f32 = 24.0;
 /// The text starts 24 px in; leave 8 px after it to match the space before
 /// the icon.
 const BADGE_PADDING_X: f32 = BADGE_TEXT_LEFT + 8.0;
-/// The width the search field aims for, the most it ever takes, and the
-/// least it shrinks to before the badges give up their labels instead.
-const SEARCH_IDEAL: f32 = 200.0;
-const SEARCH_MAX: f32 = 440.0;
+/// The least the search field shrinks to before the badges give up their
+/// labels instead.
 const SEARCH_FLOOR: f32 = 130.0;
 // After the badges collapse, a right panel can leave less than 130 points.
 // Keep the original 80-point minimum inside the page's own toolbar.
@@ -96,21 +94,20 @@ struct TopbarFit {
     labels: bool,
 }
 
-/// Divide the bar. The search field keeps the half it has always had, but
-/// never so much that the right end has to reach over it, and the badges
-/// fall back to their icons before the field shrinks past reading size.
+/// Divide the bar. The search field fills everything up to the right end,
+/// less a gap before it, and the badges fall back to their icons before the
+/// field shrinks past reading size.
 ///
 /// `labelled` and `icons` are what the badges ask for with and without their
 /// text, each already including the spacing that precedes it.
 fn topbar_fit(room: f32, controls: f32, labelled: f32, icons: f32) -> TopbarFit {
-    // SEARCH_IDEAL is above SEARCH_FLOOR, so the clamp below is well ordered.
-    let ideal = (room * 0.5).clamp(SEARCH_IDEAL, SEARCH_MAX);
     let labels = room - controls - labelled >= SEARCH_FLOOR;
     let badges = if labels { labelled } else { icons };
+    // On the narrowest page not even SEARCH_MIN fits.
+    let left = (room - controls - badges).max(0.0);
     TopbarFit {
-        // Never wider than what is left: on the narrowest page not even
-        // SEARCH_MIN fits.
-        search: (room - controls - badges).clamp(0.0, ideal),
+        // The gap goes first when the field would drop below its floor.
+        search: (left - ITEM_SPACING).max(left.min(SEARCH_FLOOR)),
         labels,
     }
 }
@@ -778,13 +775,13 @@ mod topbar_fit_tests {
     }
 
     #[test]
-    fn a_wide_bar_keeps_the_field_it_always_had() {
-        let fit = topbar_fit(2000.0, RIGHT_CONTROLS_WIDTH, DEVICE + UPDATE, CHIP * 2.0);
-        assert_eq!(fit.search, SEARCH_MAX);
-        assert!(fit.labels);
-        // Half the room, as before, while half still fits.
-        let fit = topbar_fit(700.0, RIGHT_CONTROLS_WIDTH, 0.0, 0.0);
-        assert_eq!(fit.search, 350.0);
+    fn the_field_fills_the_bar_up_to_the_right_end() {
+        for room in [700.0, 1400.0, 2000.0] {
+            let fit = topbar_fit(room, RIGHT_CONTROLS_WIDTH, DEVICE + UPDATE, CHIP * 2.0);
+            assert!(fit.labels);
+            let over = right_end(room, DEVICE + UPDATE, CHIP * 2.0);
+            assert!((over + ITEM_SPACING).abs() < 0.01, "gap is {} px", -over);
+        }
     }
 
     #[test]
@@ -867,7 +864,6 @@ mod topbar_fit_tests {
         while room <= 2400.0 {
             let fit = topbar_fit(room, RIGHT_CONTROLS_WIDTH, DEVICE + UPDATE, CHIP * 2.0);
             assert!(fit.search >= SEARCH_FLOOR, "field is {} px", fit.search);
-            assert!(fit.search <= SEARCH_MAX);
             room += 1.0;
         }
     }
